@@ -17,6 +17,8 @@ PowerTokens is an OpenAI-compatible API for Chinese models. You can pay with a c
 
 Create an account, open the dashboard, and add Credits if your balance is empty. New-user bonus Credits are not always on, so do not assume a fresh account already has a balance. Then create a key and keep it out of git.
 
+Need a key? [Create one](https://www.powertokens.ai/api-keys?utm_source=github&utm_medium=readme&utm_campaign=cookbook) · [Top up](https://www.powertokens.ai/billing?utm_source=github&utm_medium=readme&utm_campaign=cookbook).
+
 ```bash
 export POWERTOKENS_API_KEY="your-key"
 ```
