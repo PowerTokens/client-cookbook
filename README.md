@@ -2,7 +2,7 @@
 
 This is a paste-ready configuration guide for pointing Cursor, Claude Code, OpenCode, and Cherry Studio at the PowerTokens API. It is a static cookbook only. There is no installer or one-click helper.
 
-PowerTokens is an OpenAI-compatible API for Chinese models. You can pay with a credit card or PayPal, and you do not need a Chinese phone number to sign up. The same API key works across the tools in this guide. Most of them speak Chat Completions. Claude Code is the exception: it speaks the Anthropic Messages API, which PowerTokens also exposes natively.
+PowerTokens is an OpenAI-compatible API for Chinese models, plus Claude, GPT and Gemini. You can pay with a credit card or PayPal, and you do not need a Chinese phone number to sign up. The same API key works across the tools in this guide. Most of them speak Chat Completions. Claude Code is the exception: it speaks the Anthropic Messages API, which PowerTokens also exposes natively.
 
 ## Shared values
 
